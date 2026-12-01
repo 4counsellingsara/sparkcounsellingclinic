@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800&display=swap");
+
 :root {
   --bg: #F8F5EF;
   --surface: #ffffff;
@@ -19,7 +21,7 @@ html {
 
 body {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Nunito Sans", Arial, sans-serif;
   color: var(--text);
   background: var(--bg);
   line-height: 1.7;
@@ -573,3 +575,9 @@ h2 { font-size: clamp(1.65rem, 3vw, 2.5rem); }
   .announcement-banner a { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
+
+/* Spark typography */
+:root { --heading-font: "Lora", Georgia, serif; --body-font: "Nunito Sans", Arial, sans-serif; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--heading-font); font-weight: 500; }
+button, input, select, textarea { font-family: var(--body-font); }
+.nav-links, .button, .eyebrow, .announcement-banner { font-family: var(--body-font); }
