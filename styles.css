@@ -648,3 +648,68 @@ button, input, select, textarea { font-family: var(--body-font); }
 .fee-table-wrap {overflow-x:auto;}.fee-table {width:100%;border-collapse:collapse;min-width:480px;}.fee-table th,.fee-table td {padding:.75rem;text-align:left;border-bottom:1px solid #D5DED4;}.fee-table th {background:#E5EBE4;}
 @media(min-width:1101px){.site-header .nav-links {gap:clamp(.55rem,1vw,1.2rem);font-size:.95rem;}.site-header .site-logo {max-width:190px;}}
 @media(max-width:1100px){.site-header .menu-toggle {display:inline-flex;}.site-header .nav-links {display:none;}.site-header .nav-links.open {display:flex;position:absolute;top:100%;right:1rem;flex-direction:column;align-items:stretch;background:#1C3028;border:1px solid #C4A46D;border-radius:12px;padding:1rem;width:min(340px,calc(100vw - 2rem));max-height:calc(100dvh - 100px);overflow-y:auto;}.site-header .nav-panel {position:static;min-width:0;margin:.25rem 0;}.site-header .nav-links a {white-space:normal;}}
+
+/* =========================================
+   SPARK — HYPERLINK STYLING
+   ========================================= */
+
+/* General content links */
+main a:not(.button) {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease,
+              border-color 0.2s ease;
+}
+
+/* Links within paragraphs */
+main p a:not(.button) {
+  border-bottom: 1px solid #A27D40;
+}
+
+/* Hover effect */
+main a:not(.button):hover {
+  border-bottom-color: #A27D40;
+  cursor: pointer;
+}
+
+/* Keyboard accessibility */
+main a:not(.button):focus-visible {
+  outline: 2px solid #A27D40;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* Footer links */
+.site-footer a:not(.footer-logo-link) {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: #C4A46D;
+}
+
+/* Footer contact links */
+.footer-contact a {
+  border-bottom: 1px solid #C4A46D;
+}
+
+/* Announcement banner links */
+.announcement-banner a {
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px solid currentColor;
+}
+
+/* Standalone text links */
+main .text-link {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+main .text-link:hover {
+  border-bottom: 1px solid #A27D40;
+}
